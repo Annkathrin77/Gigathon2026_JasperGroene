@@ -1,0 +1,99 @@
+Die Schrumpf- und Vergrößerungsmaschine 
+
+## Geschichte
+
+Ich sitze in meinem Kinderzimmer und baue mit fischertechnik.
+Letzte Woche hatte ich eine verrückte Idee: Eine Maschine, die Gegenstände schrumpfen und vergrößern kann.
+Seit Tagen arbeite ich daran. Schraube für Schraube, Zahnrad für Zahnrad.
+Heute ist es endlich so weit. Die Maschine ist fertig. Vorsichtig schließe ich die Batterie an.
+Mein Herz klopft schneller. Jetzt kommt der erste Test.
+Ich drücke den Knopf ... Nichts. Dann plötzlich ...
+Ein seltsames Kribbeln durchströmt meinen ganzen Körper.
+Das Kribbeln wird stärker und stärker.
+Und dann ist es plötzlich vorbei. Verwirrt schaue ich mich um.
+Irgendetwas stimmt nicht. Mein Schreibtisch wirkt riesig.
+Das Bett sieht aus wie ein Berg. Selbst die Bücher in meinem Regal ragen wie Hochhäuser über mir auf.
+Da wird mir klar, was passiert ist: Die Maschine funktioniert!
+Aber anstatt einen Gegenstand zu schrumpfen, habe ich mich selbst geschrumpft.
+Einen Moment lang freue ich mich. Meine Erfindung funktioniert tatsächlich.
+Doch die Freude hält nicht lange an. Wie soll ich jetzt wieder normal groß werden?
+Schnell laufe ich zur Maschine zurück und drücke erneut den Knopf.
+Nichts passiert. Die Batterie ist leer.
+Ohne eine neue Batterie kann ich die Maschine nicht benutzen.
+Irgendwo in meinem Zimmer muss noch eine Batterie liegen.
+Ich weiß, dass ich eine habe. Ich muss sie nur finden.
+Also fasse ich meinen Mut zusammen und mache mich auf den Weg.
+Mein Abenteuer beginnt jetzt.
+
+
+## Spielziel
+
+Finde die Batterie und bringe sie zurück zur Schrumpf- und Vergrößerungsmaschine.
+Erst dann kannst du wieder auf normale Größe wachsen und das Spiel gewinnen.
+
+
+## Spielstart
+
+Das Spiel wird über die Datei: main.py gestartet.
+
+
+## Steuerung
+
+W = Nach oben bewegen
+A = Nach links bewegen
+S = Nach unten bewegen
+D = Nach rechts bewegen
+
+
+## Schwierigkeitsgrade
+
+Leicht = 20 Mut
+Mittel = 15 Mut
+Schwer = 10 Mut
+Je weniger Mut du hast, desto schwieriger wird die Expedition.
+
+
+## Objekte im Zimmer
+
+⚙️ Maschine
+🛏️ Bett
+🗄️ Schrank
+📚 Regal
+🔋 Batterie
+🍪 Kekskrümel
+
+
+## Zufallsereignisse
+
+Während der Reise können verschiedene Ereignisse auftreten:
+🐱 Katze
+🤖 Staubsaugerroboter
+🌧️ Regen
+Diese Ereignisse können Mut kosten.
+
+
+## Geheime Testbefehle
+
+Diese Befehle wurden zum Testen des Spiels eingebaut.
+/aufgeben 
+/position
+/mut
+und einen geheimen Befehl der nicht gelistet wird da er dem Spieler sofort die Batterie gibt.
+
+## Spielende
+
+
+### Erfolg
+
+🔋 Batterie gefunden
+⚙️ Batterie zur Maschine gebracht
+🏆 Der Spieler wieder normal groß geworden
+
+
+### Niederlage
+
+❌ Mut aufgebraucht
+Der Spieler verliert den Mut und gibt die Suche auf.
+
+
+Viel Spaß beim Spielen!
